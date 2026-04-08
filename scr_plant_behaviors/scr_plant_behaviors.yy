@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_plant_behaviors",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_plant_behaviors",
+  "parent":{
+    "name":"Lifeforms",
+    "path":"folders/Scripts/Behaviors/Lifeforms.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
